@@ -63,6 +63,7 @@
   skills:
     - Outreach
     - Team Collaboration
+    - Organizing Events
 
 - name: Lucas
   role: Motivation · Building & Disassembly
@@ -74,3 +75,23 @@
     - Building
     - Disassembly
     - Motivation
+
+- name: Mariya
+  role: Outreach
+  grade: 11
+  graduation_year: 2028
+  bio: A junior at international school of Minnesota. This is her first year and first season in FTC robotics. She has participated  in organizing school activities, youth government programs and loves meeting new people. She also enjoys singing, acting, and knows 4 languages
+  image: /assets/images/Mariya.jpg
+  skills:
+    - Outreach
+    - Networking
+    - Creative Design and Presentation
+
+- name: Greta
+  role: Outreach
+  grade: 11
+  graduation_year: 2028
+  bio: TBD
+  image: /assets/images/Greta.jpg
+  skills: TBD
+    - TBD
