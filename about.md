@@ -89,11 +89,11 @@ permalink: /about/
       <div class="flex flex-col sm:flex-row items-center gap-4">
         <svg class="h-12 w-12 text-[var(--color-accent)]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
         <div class="flex-1">
-          <h3 class="font-semibold text-lg mb-1 text-[var(--color-text)]">2025-2026 Robotics Portfolio</h3>
-          <p class="text-sm text-[var(--color-text-muted)] mb-4">Explore our comprehensive engineering notebook covering robot design and outreach efforts.</p>
+          <h3 class="font-semibold text-lg mb-1 text-[var(--color-text)]">2026–2027 BIOBUZZ Engineering Portfolio</h3>
+          <p class="text-sm text-[var(--color-text-muted)] mb-4">See how the team approached the BIOBUZZ challenge, from game strategy and robot design to software and outreach.</p>
           <div class="flex flex-col sm:flex-row gap-3">
             <a href="{{ '/portfolio/' | relative_url }}" class="inline-flex items-center justify-center px-5 py-2.5 bg-[var(--color-accent)] hover:bg-[var(--color-accent-dark)] text-white font-medium rounded-sm transition-colors focus-visible:ring-2 focus-visible:ring-[var(--color-accent)]">View Portfolio</a>
-            <a href="{{ '/assets/images/Robotics Portfolio 2025-2026.pdf?v=' | relative_url }}{{ site.time | date: '%s' }}" download class="inline-flex items-center justify-center px-5 py-2.5 border-2 border-[var(--color-primary)] text-[var(--color-primary)] hover:bg-[var(--color-primary)] hover:text-white font-medium rounded-sm transition-colors focus-visible:ring-2 focus-visible:ring-[var(--color-accent)]">Download PDF</a>
+            <a href="{{ site.data.portfolios.biobuzz.pdf | relative_url }}" download class="inline-flex items-center justify-center px-5 py-2.5 border-2 border-[var(--color-primary)] text-[var(--color-primary)] hover:bg-[var(--color-primary)] hover:text-white font-medium rounded-sm transition-colors focus-visible:ring-2 focus-visible:ring-[var(--color-accent)]">Download PDF</a>
           </div>
         </div>
       </div>
