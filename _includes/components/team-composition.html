@@ -1,0 +1,22 @@
+{%- assign grades = include.roster | sort: 'grade' | reverse | group_by: 'grade' -%}
+{%- assign composition = '' | split: '' -%}
+{%- for grade in grades -%}
+  {%- case grade.name -%}
+    {%- when '12' -%}{% assign labels = 'senior,seniors' %}
+    {%- when '11' -%}{% assign labels = 'junior,juniors' %}
+    {%- when '10' -%}{% assign labels = 'sophomore,sophomores' %}
+    {%- when '9' -%}{% assign labels = 'freshman,freshmen' %}
+    {%- when '8' -%}{% assign labels = 'eighth grader,eighth graders' %}
+    {%- when '7' -%}{% assign labels = 'seventh grader,seventh graders' %}
+    {%- else -%}{% assign labels = 'in grade ' | append: grade.name %}
+  {%- endcase -%}
+  {%- assign labels = labels | split: ',' -%}
+  {%- if grade.size == 1 -%}
+    {%- assign label = labels | first -%}
+  {%- else -%}
+    {%- assign label = labels | last -%}
+  {%- endif -%}
+  {%- assign description = grade.size | append: ' ' | append: label -%}
+  {%- assign composition = composition | push: description -%}
+{%- endfor -%}
+{{- composition | array_to_sentence_string | escape -}}

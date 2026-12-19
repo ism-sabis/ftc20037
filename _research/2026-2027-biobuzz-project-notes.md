@@ -69,10 +69,10 @@ Useful follow-up checks are to verify which axles should rotate, whether each ge
 
 ## Website state and copy
 
-- The current roster is Roshan, Ryan, Asif, Ean, Alex, Yevhen, and Lucas: two seniors, four juniors, and one seventh grader.
+- The About page and the current season use the student roster in `_data/team.yml`. Archived rosters are in `_data/season_teams.yml`.
 - Roshan and Ryan appear in every season in the archive. Asif, Ean, and Alex have been with the team since at least 2025-2026. Yevhen is joining Standard Deviation this season.
 - Mentor support is one lead mentor with industry engineering experience.
-- The public Team Overview should list the current seven members and team composition, without the archive-history and mentor-support bullets.
+- The public Team Overview should derive the student count, names, and grade breakdown from the season roster. Keep the archive history and mentor details out of this section.
 - Lucas's bio should say he enjoys taking things apart to see how they work, helps with building and disassembly, and keeps the team motivated.
 - The “Additional Member — Coming Soon” card and matching Team Overview sentence have been removed.
 - The public game name on this season page should be **BIOBUZZ** without “presented by RTX.” The full official game name remains in internal research notes.
